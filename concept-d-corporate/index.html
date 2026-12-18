@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>DocGo Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Arimo:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  DocGo Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/docgo-ir-concept/
+  Styled from the company's own CORPORATE website (https://docgo.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. DocGo's build uses: 1 aerial hero + tiles -> 2 For Partners mint card -> 3 Our Ecosystem card -> 4 cyan card (Hicuity).
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Re-module a slide if the site has no such
+  module. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="DocGo Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-hero" data-index="0">
+      <!-- Module: homepage hero (aerial video of a DocGo vehicle, Tungsten caps, one-line sub-head). The tagline is the
+           site's own. Facts: Nov 2026 investor presentation (3,000+ clinical staff, 900+ vehicles). -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Company image: aerial view of a DocGo vehicle on a tree-lined road, from the docgo.com homepage video">
+      <div class="hero-copy">
+        <h2>High quality, highly accessible health care for all</h2>
+        <p class="hero-desc">Mobile health care, remote patient monitoring and medical transportation, from hospital to home.</p>
+      </div>
+      <div class="tiles">
+        <div class="tile"><p class="t-val">3,000+</p><p class="t-lab">Clinical staff</p></div>
+        <div class="tile"><p class="t-val">900+</p><p class="t-lab">Mobile health vehicles</p></div>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Mobile health -->
+    <section class="slide m-card mint" data-index="1">
+      <!-- Module: homepage 'For Partners' mint card over its blood-oxygen home-visit photo.
+           Facts: Q3 2026 release (1.8M+ patients assigned; +15% phlebotomy, +12.5% virtual care and lab orders). -->
+      <img class="card-photo" src="assets/slide-2.jpg" alt="Company image: a patient checking her blood oxygen at home, from the docgo.com homepage">
+      <div class="card">
+        <h2>For Partners</h2>
+        <p class="card-desc">1.8M+ patients assigned by payer and provider partners for care gap closure since inception.</p>
+        <div class="d-stats">
+          <div class="d-stat"><p class="d-value">+15%</p><p class="d-label">Mobile phlebotomy volume</p></div>
+          <div class="d-stat"><p class="d-value">+12.5%</p><p class="d-label">Virtual care and lab orders</p></div>
+        </div>
+        <p class="card-note">Q3 2026 vs Q3 2025</p>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Transport -->
+    <section class="slide m-eco" data-index="2">
+      <!-- Module: homepage 'Our Ecosystem' card (Medical Transportation photo, caps label on the image).
+           Facts: Q3 2026 release and 10-Q (segment revenue $53.3M vs $50.1M; US volume +13%); deck (700,000+ in 2025). -->
+      <h2 class="eco-h">Our Ecosystem</h2>
+      <figure class="eco-card">
+        <img src="assets/slide-3.jpg" alt="Company image: a DocGo medical transportation vehicle, from the docgo.com homepage">
+        <figcaption>Medical<br>Transportation</figcaption>
+      </figure>
+      <div class="d-stats">
+        <div class="d-stat"><p class="d-value">$53.3M</p><p class="d-label">Q3 2026 segment revenue, from $50.1M</p></div>
+        <div class="d-stat"><p class="d-value">+13%</p><p class="d-label">US transport volume, year over year</p></div>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Hicuity -->
+    <section class="slide m-card cyan" data-index="3">
+      <!-- Module: homepage 'For Patients' cyan card style, with the Virtual Care & Telehealth ecosystem photo.
+           Facts: Dec 4, 2026 8-K (closed Dec 1); deck (~150 facilities, 3,500+ monitored beds, 30+ states). -->
+      <img class="card-photo" src="assets/slide-4.jpg" alt="Company image: a virtual care clinician at a laptop, from the docgo.com homepage">
+      <div class="card">
+        <p class="card-kick">Dec 1, 2026</p>
+        <h2>DocGo Welcomes Hicuity Health</h2>
+        <p class="card-desc">Tele-ICU, Virtual Nursing and Telemetry Monitoring, from the hospital to the home.</p>
+        <div class="d-stats">
+          <div class="d-stat"><p class="d-value">~150</p><p class="d-label">Facilities served</p></div>
+          <div class="d-stat"><p class="d-value">3,500+</p><p class="d-label">Monitored beds</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.svg" alt="DocGo Inc." width="96" height="18">
+    <span id="ticker">NASDAQ:&nbsp;DCGO</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Mobile health"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Transport"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Hicuity"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>For Investors</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Figures from company filings, Q3 2026 results and the Nov 2026 investor presentation. Forward-looking statements, incl. Hicuity integration and growth. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
